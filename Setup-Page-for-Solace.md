@@ -1,6 +1,8 @@
 # Solace PubSub+
 
-[Solace Corp](https://solace.com)
+[Solace PubSub+ Broker](https://solace.com)
+
+This page assumes you have some familiarity with the Solace PubSub+ Broker. If not, you can read the [Solace Documentation)[https://docs.solace.com/All-Docs.htm].
 
 There are two ways for the Solace provider to fetch topics and queues:
 
