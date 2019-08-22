@@ -15,8 +15,10 @@ If you provide a value in the cfJndiName field, then the provider will use the J
 There are two ways for the Solace provider to fetch topics and queues:
 
 1. Using JNDI. If you provide a comma-separated list of names in the queueJndiNames field, then the provider will 
-retrieve those queues using JNDI.
-
+retrieve those queues using JNDI. Likewise if you provide a comma-separated list of topic names in the topicJndiNames field, the provider will look up the topics using JNDI.
 
 2. Using the Management interface.
+
+If you provide a management URI, management username and management password, then the provider will look up the queues and topics regardless of whether they have JNDI names. You can restrict the queues that are retrieved by entering a comma-separated list of queue names in the physicalQueues field.
+
 
