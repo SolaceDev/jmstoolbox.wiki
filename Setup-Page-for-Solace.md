@@ -2,7 +2,7 @@
 
 [Solace PubSub+ Broker](https://solace.com)
 
-This page assumes you have some familiarity with the Solace PubSub+ Broker. If not, you can read the [Solace Documentation)[https://docs.solace.com/All-Docs.htm].
+This page assumes you have some familiarity with the Solace PubSub+ Broker. If not, you can read the [Solace Documentation](https://docs.solace.com/All-Docs.htm).
 
 ## Connecting to Solace
 
