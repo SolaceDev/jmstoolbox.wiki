@@ -21,6 +21,7 @@ retrieve those queues using JNDI. Likewise if you provide a comma-separated list
 
 ### Using the Management interface.
 
-If you provide a management URI, management username and management password, then the provider will look up the queues regardless of whether they have JNDI names. You can restrict the queues that are retrieved by entering a comma-separated list of queue names in the physicalQueues field.
+If you provide a management URI, management username and management password, then the provider will look up the queues regardless of whether they have JNDI names. You can restrict the queues that are retrieved by entering a comma-separated list of queue names in the physicalQueues field. This method bypasses JMS and uses Solace’s SEMP interface to retrieve the list of queues.
+
 
 
